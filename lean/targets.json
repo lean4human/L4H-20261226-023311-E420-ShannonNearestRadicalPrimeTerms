@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "9d931d67d3dac93ced2274d29059adc00b399377176f2b7a202d7ec34e895bdc",
-      "source": {
-        "revision": "8af812c2f9a79380b0b8bdb1f08f41709af141e3",
-        "path": "README.md",
-        "sha256": "adb88ae278da25b4dd3d4c4ca19f91853b70ac82e6bab3996ab83c91b3f7fefa",
-        "authors": [
-          "Scott R. Shannon"
-        ],
-        "locator": "Scott R. Shannon, OEIS A394421, revision eight, lines five through seven, prime terms in order and the index of the last one in the stated range.",
-        "prior_credit": "Scott R. Shannon reported this finite computation and added the second seed to the prime list in the fifth revision."
-      },
       "reading": {
         "en": {
           "statement": "Among the first $10^7$ terms of Shannon’s nearest unused sequence with a shared factor and new adjacent product radical, the prime terms in order of appearance are exactly\n$2,7,31,53,23,83,1847,1223,37,127,5531,2591$.\nThe last occurs at $a(6547201)=2591$.",
@@ -35,7 +23,43 @@
           "title": "香农就近选数的相邻乘积根基数列前一千万项中的素数",
           "value": "该表确定出现顺序，排除了整个区间内的其他素数项，也指明了最后一项的位置。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The initial prime two and the ten millionth term are included. A prime value is tested at its position, without sorting.",
+        "correspondence": {
+          "conclusion": "The ordered list of all prime terms in the specified prefix and the last reported position are both correct.",
+          "correspondence": "The list of indices starts at zero and is shifted by one. Filtering their values by primality preserves order. The exact final position is asserted separately.",
+          "definitions": "Positive indices and values. A candidate is unused, shares a nontrivial factor with the preceding value and introduces a new product radical. Distance from the preceding value is minimized before the candidate itself.",
+          "hypotheses": "Start with $a(1)=1$ and $a(2)=2$. Write $\\operatorname{rad}(t)$ for the product of the distinct prime divisors of $t$. At step $n\\ge3$ put $u=a(n-1)$. Among unused positive integers $x$ with $\\gcd(x,u)>1$ and\n$$\\operatorname{rad}(xu)\\ne\\operatorname{rad}(a(j)a(j+1))\\quad(1\\le j\\le n-2),$$\nchoose one minimizing $|x-u|$. In a tie choose the smaller integer.",
+          "reviewer": "site-review-0GbNBV12P5X7_CbmJSVxCpMNtIe1reVXR3FL2CaJjRg",
+          "scope": "The initial prime two and the ten millionth term are included. A prime value is tested at its position, without sorting.",
+          "source_statement": "Among the first $10^7$ terms of Shannon’s nearest unused sequence with a shared factor and new adjacent product radical, the prime terms in order of appearance are exactly\n$2,7,31,53,23,83,1847,1223,37,127,5531,2591$.\nThe last occurs at $a(6547201)=2591$."
+        },
+        "dependencies": "Positive integers, prime factors, finite products, greatest common divisors, natural distance and lists.",
+        "domains": "Positive indices and values. A candidate is unused, shares a nontrivial factor with the preceding value and introduces a new product radical. Distance from the preceding value is minimized before the candidate itself.",
+        "evidence": {
+          "audit_sha256": "ae034ad60f0ddf3e7a4362fd8ceee31f31bfa81c5eb124ad49aa71ba050a9d46",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2542c8669adc11b1a2af1ffe17bae26b89af815fb8e3513750f6dbfb0d8d65e9"
+        },
+        "nonvacuity": "A fresh prime larger than all values in the prefix times the preceding term gives an eligible candidate. Its new prime divisor distinguishes its product radical. The previous value is at least two after the seeds. The finite prefix predicate fixes the smaller value in each tie.",
+        "preparer": "site-publication-8af812c2f9a79380b0b8bdb1f08f41709af141e3",
+        "reviewer": "site-review-0GbNBV12P5X7_CbmJSVxCpMNtIe1reVXR3FL2CaJjRg",
+        "source_sha256": "adb88ae278da25b4dd3d4c4ca19f91853b70ac82e6bab3996ab83c91b3f7fefa",
+        "target_digest": "9d931d67d3dac93ced2274d29059adc00b399377176f2b7a202d7ec34e895bdc"
+      },
+      "source": {
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A394421, revision eight, lines five through seven, prime terms in order and the index of the last one in the stated range.",
+        "path": "README.md",
+        "prior_credit": "Scott R. Shannon reported this finite computation and added the second seed to the prime list in the fifth revision.",
+        "revision": "8af812c2f9a79380b0b8bdb1f08f41709af141e3",
+        "sha256": "adb88ae278da25b4dd3d4c4ca19f91853b70ac82e6bab3996ab83c91b3f7fefa"
+      },
+      "state": "ready",
+      "target_digest": "9d931d67d3dac93ced2274d29059adc00b399377176f2b7a202d7ec34e895bdc"
     }
   }
 }
