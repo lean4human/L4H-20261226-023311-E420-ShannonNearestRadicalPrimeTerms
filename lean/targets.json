@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-023311-E420-ShannonNearestRadicalPrimeTerms",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "9d931d67d3dac93ced2274d29059adc00b399377176f2b7a202d7ec34e895bdc",
+      "source": {
+        "revision": "8af812c2f9a79380b0b8bdb1f08f41709af141e3",
+        "path": "README.md",
+        "sha256": "adb88ae278da25b4dd3d4c4ca19f91853b70ac82e6bab3996ab83c91b3f7fefa",
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A394421, revision eight, lines five through seven, prime terms in order and the index of the last one in the stated range.",
+        "prior_credit": "Scott R. Shannon reported this finite computation and added the second seed to the prime list in the fifth revision."
+      },
+      "reading": {
+        "en": {
+          "statement": "Among the first $10^7$ terms of Shannon’s nearest unused sequence with a shared factor and new adjacent product radical, the prime terms in order of appearance are exactly\n$2,7,31,53,23,83,1847,1223,37,127,5531,2591$.\nThe last occurs at $a(6547201)=2591$.",
+          "title": "Prime terms in the first ten million choices of Shannon’s nearest radical sequence",
+          "value": "The list specifies the order, excludes other prime terms throughout the interval and locates the last one."
+        },
+        "zh": {
+          "statement": "香农的就近选数数列要求与前项有非平凡公因子，且相邻乘积的根基未曾出现。前 $10^7$ 项中的素数按出现次序恰为\n$2,7,31,53,23,83,1847,1223,37,127,5531,2591$。\n其中最后一个出现在 $a(6547201)=2591$。",
+          "title": "香农就近选数的相邻乘积根基数列前一千万项中的素数",
+          "value": "该表确定出现顺序，排除了整个区间内的其他素数项，也指明了最后一项的位置。"
+        }
+      }
+    }
+  }
 }
